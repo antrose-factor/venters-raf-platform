@@ -88,7 +88,6 @@ export function generateThaboNkosiActivities(matterId: string, users: User[]): A
 export function generateSiphoDlaminiActivities(matterId: string, users: User[]): Activity[] {
   const garth = users[0];
   const linda = users[1];
-  const armand = users[2];
 
   const activities: ActivityTemplate[] = [
     // Recent RAF follow-ups
@@ -170,7 +169,7 @@ export function generateZaneleKhumaloActivities(matterId: string, users: User[])
 export function generateGenericActivities(
   matterId: string,
   caseReference: string,
-  stage: string,
+  _stage: string,
   users: User[],
   count: number = 10
 ): Activity[] {

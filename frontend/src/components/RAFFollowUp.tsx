@@ -185,7 +185,7 @@ Venters Attorneys Inc.`,
 export function RAFFollowUp({
   caseReference,
   clientName,
-  matterId,
+  matterId: _matterId,
   rafSubmissionDate,
   lastFollowUpDate,
 }: RAFFollowUpProps) {

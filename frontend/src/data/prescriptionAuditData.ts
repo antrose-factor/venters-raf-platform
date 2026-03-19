@@ -98,7 +98,7 @@ export function generatePrescriptionAuditTrail(caseId: string, daysUntilPrescrip
     },
   ];
 
-  attorneyActions.forEach((action, index) => {
+  attorneyActions.forEach((action) => {
     trail.push({
       _id: `audit_${caseId}_${idCounter++}`,
       timestamp: now.subtract(action.daysAgo, 'days').set('hour', 14).set('minute', 30).toISOString(),

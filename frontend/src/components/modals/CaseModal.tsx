@@ -109,6 +109,8 @@ export function CaseModal({ isOpen, onClose, matter }: CaseModalProps) {
         responsibleAttorney: {
           _id: 'u1',
           name: 'Garth Venters',
+          email: 'garth@venters.co.za',
+          role: 'attorney' as const,
         },
       });
 

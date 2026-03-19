@@ -22,7 +22,7 @@ export function ClientsList() {
     const matchesSearch =
       client.fullName.toLowerCase().includes(searchTerm.toLowerCase()) ||
       client.email?.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      client.primaryPhone.includes(searchTerm) ||
+      client.primaryPhone?.includes(searchTerm) ||
       client.idNumber?.includes(searchTerm);
     return matchesSearch;
   });

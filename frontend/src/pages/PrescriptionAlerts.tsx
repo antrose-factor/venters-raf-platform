@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AlertTriangle, Calendar, User, MapPin, Filter } from 'lucide-react';
-import { Card, CardContent, CardHeader, CardTitle } from '../components/common/Card';
+import { Card, CardContent } from '../components/common/Card';
 import { Badge } from '../components/common/Badge';
 import { useApp } from '../context/AppContext';
 import { getAlertLevelColor, formatDate } from '../utils/helpers';

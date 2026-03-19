@@ -80,8 +80,6 @@ export function CaseDetail() {
     // Update case to stop prescription alerts
     updateMatter(matter._id, {
       prescriptionAlertLevel: 'green',
-      summonsIssued: true,
-      summonsIssuedDate: new Date().toISOString(),
     });
     showToast('success', 'Summons marked as issued. Prescription monitoring updated.');
   };

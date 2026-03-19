@@ -1,7 +1,6 @@
-import { createContext, useContext, useState, useEffect, ReactNode } from 'react';
+import { createContext, useContext, useState, useEffect, type ReactNode } from 'react';
 import { mockMatters, mockActivities, mockClients, mockUsers } from '../data/mockData';
 import type { Matter, Activity, Client, User } from '../types';
-import dayjs from 'dayjs';
 
 interface AppContextType {
   matters: Matter[];
@@ -65,11 +64,13 @@ export function AppProvider({ children }: { children: ReactNode }) {
     // Add activity for case creation
     addActivity({
       matterId: newMatter._id,
-      type: 'case_created',
+      activityType: 'case_created',
       description: `Case ${newMatter.referenceNumber} created`,
       performedBy: {
         _id: 'u1',
         name: 'Current User',
+        email: 'user@venters.com',
+        role: 'attorney' as const,
       },
     });
   };
@@ -86,11 +87,13 @@ export function AppProvider({ children }: { children: ReactNode }) {
     // Add activity for case update
     addActivity({
       matterId: id,
-      type: 'case_updated',
+      activityType: 'case_updated',
       description: 'Case details updated',
       performedBy: {
         _id: 'u1',
         name: 'Current User',
+        email: 'user@venters.com',
+        role: 'attorney' as const,
       },
     });
   };
@@ -115,11 +118,13 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
     addActivity({
       matterId,
-      type: 'document_uploaded',
+      activityType: 'document_uploaded',
       description: `Document "${document.name}" uploaded`,
       performedBy: {
         _id: 'u1',
         name: 'Current User',
+        email: 'user@venters.com',
+        role: 'attorney' as const,
       },
     });
   };
@@ -133,11 +138,13 @@ export function AppProvider({ children }: { children: ReactNode }) {
 
     addActivity({
       matterId,
-      type: 'communication_logged',
+      activityType: 'communication_logged',
       description: `${communication.type}: ${communication.summary}`,
       performedBy: {
         _id: 'u1',
         name: 'Current User',
+        email: 'user@venters.com',
+        role: 'attorney' as const,
       },
     });
   };

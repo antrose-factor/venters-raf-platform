@@ -1,10 +1,10 @@
 import { useState } from 'react';
-import { CheckCircle2, Clock, AlertTriangle, Pause, Send, X } from 'lucide-react';
+import { CheckCircle2, AlertTriangle, Pause, Send, X } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from './common/Card';
 import { Button } from './common/Button';
 import { Badge } from './common/Badge';
 import { useToast } from '../context/ToastContext';
-import { generatePrescriptionAuditTrail, getAuditEntryStyle, type PrescriptionAuditEntry } from '../data/prescriptionAuditData';
+import { generatePrescriptionAuditTrail, getAuditEntryStyle } from '../data/prescriptionAuditData';
 import dayjs from 'dayjs';
 import relativeTime from 'dayjs/plugin/relativeTime';
 
@@ -21,7 +21,7 @@ interface PrescriptionAuditTrailProps {
 }
 
 export function PrescriptionAuditTrail({
-  caseId,
+  caseId: _caseId,
   caseReference,
   clientName,
   daysUntilPrescription,

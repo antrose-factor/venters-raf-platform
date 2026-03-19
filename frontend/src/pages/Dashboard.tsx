@@ -4,7 +4,7 @@ import { Badge } from '../components/common/Badge';
 import { BillableTimeWidget } from '../components/widgets/BillableTimeWidget';
 import { RedFlagsWidget } from '../components/widgets/RedFlagsWidget';
 import { useApp } from '../context/AppContext';
-import { mockDashboardStats, getCasesApproachingPrescription } from '../data/mockData';
+import { mockDashboardStats } from '../data/mockData';
 import { getAlertLevelColor, getRelativeTime, getCaseStageLabel } from '../utils/helpers';
 import { useNavigate } from 'react-router-dom';
 
